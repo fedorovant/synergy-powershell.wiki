@@ -8,7 +8,8 @@ Next comes the description of all released scripts with an explanation and examp
 The PowerShell script `ILOUser-add-v10.ps1` creates the same (Not SSO), ILO user at all your Synergy or OneView infrastructure. The script was tested on OneView 3.10.07 and Servers with ILO4 (SY/BL/DL Gen9) with POSH-HPOneView v3.10.1471.1581.
 
 ### Pre-requisites
-* POSH-HPOneView 3.10 and above;
+* POSH-HPOneView 3.10 and above module;
+* HPERedfishCmdlets module;
 * Servers with ILO4 only;
 * All servers managed by HPE OneView (not monitoring mode);
 
