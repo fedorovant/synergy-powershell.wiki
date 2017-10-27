@@ -25,6 +25,15 @@ It performs the following tasks:
 * Go to the next node;
 
 ### PowerShell script
+Script executes on connected to OneView workstation by Default. If you want that script will be connect to the OneView in execution, please uncomment this part:
+
+    #write-host -ForegroundColor Yellow "You need to autorize at OneView.."
+    #$OVIP1 = Read-Host 'What is OV IP?'
+    #$OVuser1 = Read-Host 'What is OV Username?'
+    #$OVpass1 = Read-Host 'What is OV Username?' -AsSecureString
+    #$OVpass11 = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($OVpass1))
+    #Connect-HPOVMgmt -Hostname $OVIP1 -UserName $OVuser1 -Password $OVpass11
+
 Execute the script as follow:
 
     .\ILOUser-add-v10.ps1    
