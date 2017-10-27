@@ -26,5 +26,6 @@ It performs the following tasks:
 
 ### PowerShell script
 Execute the script as follow:
-    .\ILOUser-add-v10.ps1
+
+    .\ILOUser-add-v10.ps1    
 
