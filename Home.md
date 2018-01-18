@@ -59,7 +59,24 @@ It performs the following tasks:
 * Connect to HPE OneView (optional - disabled by default);
 * Give you a choice the name of prepared template;
 * Give you a choice the number of deployed server profiles;
-* Give you a choice the name of deployed server profiles;
+* Give you a choice the prefix-name of deployed server profiles;
 * Deploy, customize ESXi hosts and add it to available vCenter Server;
 * Import Photon-OVF template to ESXi;
-* Pull and start Docker containerr;
+* Pull and start Docker container;
+
+## create-profile-IS-temp-v20
+The PowerShell script `create-profile-IS-temp-v20.ps1` is one of the simplest way to create a lot of Servers Profiles at HPE Blades and Synergy Compute nodes (with OneView/Synergy). This is useful with virtualization or cluster servers deployment. The script was tested on OneView 4.00.05-0325661 and POSH-HPOneView v4.0.1554.2229.
+
+### Pre-requisites
+* POSH-HPOneView 3.10 and above module;
+* Prepare template;
+
+### Description
+The script is executed on your workstation connected to network that can be connected to HPE OneView network.
+It performs the following tasks:
+* Get credentials for OneView connection (optional - disabled by default);
+* Connect to HPE OneView (optional - disabled by default);
+* Give you a choice the name of prepared template;
+* Give you a choice the number of deployed server profiles;
+* Give you a choice the prefix-name of deployed server profiles;
+* Deploy server profiles;
