@@ -39,11 +39,8 @@ Execute the script as follow:
 
     .\ILOUser-add-v10.ps1    
 
-
-
 ## Deploy-Synergy-photon-v40-public
-The PowerShell script `deploy-Synergy-photon-v40-public.ps1` is one of the Cutomer's case that shows HPE Synergy life-cycle automation from empty hardware to full production system with Image Streamer, VMware, Photon OS and Docker containers. 
-The script was tested on OneView 4.00.05-0325661, POSH-HPOneView v4.0.1554.2229, Posh-SSH v2.2 and VMware PoweCLI 6.5 build 4624819.
+The PowerShell script `deploy-Synergy-photon-v40-public.ps1` is one of the Cutomer's case that shows HPE Synergy life-cycle automation from empty hardware to full production system with Image Streamer, VMware, Photon OS and Docker containers. The script was tested on OneView 4.00.05-0325661, POSH-HPOneView v4.0.1554.2229, Posh-SSH v2.2 and VMware PoweCLI 6.5 build 4624819.
 
 ### Pre-requisites
 * POSH-HPOneView 3.10 and above module;
