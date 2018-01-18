@@ -39,3 +39,27 @@ Execute the script as follow:
 
     .\ILOUser-add-v10.ps1    
 
+## Deploy-Synergy-photon-v40-public
+The PowerShell script `deploy-Synergy-photon-v40-public.ps1` is one of the Cutomer's case that shows HPE Synergy life-cycle automation from empty hardware to full production system with Image Streamer, VMware, Photon OS and Docker containers. The script was tested on OneView 4.00.05-0325661, POSH-HPOneView v4.0.1554.2229, Posh-SSH v2.2 and VMware PoweCLI 6.5 build 4624819.
+
+### Pre-requisites
+* POSH-HPOneView 3.10 and above module;
+* VMware PoweCLI 6.0 and above module;
+* POSH-SSH v2.0 and above module;
+* Image Streamer v3.10.02 and above;
+* ESXi IS artifact available at [GitHub](https://github.com/HewlettPackard/image-streamer-esxi);
+* Custom OS-Build plan (coming soon);
+* Prepare template based on custom OS-build plan;
+
+### Description
+The script is executed on your workstation connected to network that can be connected to HPE OneView, ESXi management network and VMs network.
+It performs the following tasks:
+* Get credentials for Photon VM connection;
+* Get credentials for OneView connection (optional - disabled by default);
+* Connect to HPE OneView (optional - disabled by default);
+* Give you a choice the name of prepared template;
+* Give you a choice the number of deployed server profiles;
+* Give you a choice the name of deployed server profiles;
+* Deploy, customize ESXi hosts and add it to available vCenter Server;
+* Import Photon-OVF template to ESXi;
+* Pull and start Docker containerr;
