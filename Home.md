@@ -80,3 +80,19 @@ It performs the following tasks:
 * Give you a choice the number of deployed server profiles;
 * Give you a choice the prefix-name of deployed server profiles;
 * Deploy server profiles;
+
+## alert-event-v10.ps1
+The PowerShell script `alert-event-v10.ps1` monitor hardware at OneView and move Server profile to another HW by alert event with HPE Blades and Synergy Compute nodes. This is useful base for your monitoring system at critical Hardware services.The script was tested on OneView 4.00.05-0325661 and POSH-HPOneView v4.0.1554.2229.
+
+### Pre-requisites
+* POSH-HPOneView 3.10 and above module;
+* Server must have virtual wwn/mac and BFS or Image Streamer boot volume for unattended boot;
+
+### Description
+The script is executed on your workstation connected to network that can be connected to HPE OneView network.
+It performs the following tasks:
+* Get credentials for OneView connection (optional - disabled by default);
+* Connect to HPE OneView (optional - disabled by default);
+* Give you a choice the name of server hardware that you need to monitor;
+* Monitor your server hardware till 'critical' event;
+* Move Server profile for first free Server Hardware in the same Enclosure Group after event happen;
