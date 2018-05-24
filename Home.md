@@ -81,6 +81,20 @@ It performs the following tasks:
 * Give you a choice the prefix-name of deployed server profiles;
 * Deploy server profiles;
 
+### PowerShell script
+Script executes on connected to OneView workstation by Default. If you want that script will be connect to the OneView in execution, please uncomment this part:
+
+    #write-host -ForegroundColor Yellow "You need to autorize at OneView.."
+    #$OVIP1 = Read-Host 'What is OV IP?'
+    #$OVuser1 = Read-Host 'What is OV Username?'
+    #$OVpass1 = Read-Host 'What is OV Username?' -AsSecureString
+    #$OVpass11 = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($OVpass1))
+    #Connect-HPOVMgmt -Hostname $OVIP1 -UserName $OVuser1 -Password $OVpass11
+
+Execute the script as follow:
+
+    .\create-profile-IS-temp-v20.ps1
+
 ## alert-event-v10
 The PowerShell script `alert-event-v10.ps1` monitor hardware at OneView and move Server profile to another HW by alert event with HPE Blades and Synergy Compute nodes. This is useful base for your monitoring system at critical Hardware services.The script was tested on OneView 4.00.05-0325661 and POSH-HPOneView v4.0.1554.2229.
 
@@ -96,3 +110,17 @@ It performs the following tasks:
 * Give you a choice the name of server hardware that you need to monitor;
 * Monitor your server hardware till 'critical' event;
 * Move Server profile for first free Server Hardware in the same Enclosure Group after event happen;
+
+### PowerShell script
+Script executes on connected to OneView workstation by Default. If you want that script will be connect to the OneView in execution, please uncomment this part:
+
+    #write-host -ForegroundColor Yellow "You need to autorize at OneView.."
+    #$OVIP1 = Read-Host 'What is OV IP?'
+    #$OVuser1 = Read-Host 'What is OV Username?'
+    #$OVpass1 = Read-Host 'What is OV Username?' -AsSecureString
+    #$OVpass11 = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($OVpass1))
+    #Connect-HPOVMgmt -Hostname $OVIP1 -UserName $OVuser1 -Password $OVpass11
+
+Execute the script as follow:
+
+    .\alert-event-v10.ps1    
