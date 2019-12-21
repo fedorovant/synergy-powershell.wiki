@@ -95,6 +95,31 @@ Execute the script as follow:
 
     .\create-profile-IS-temp-v20.ps1
 
+## ssdfirm-v01
+The PowerShell script `ssdfirm-v01.ps1` get the ILO data from CSV defined at $csvpath and return CSV with affected SSD drives at https://support.hpe.com/hpsc/doc/public/display?docId=emr_na-a00092491en_us.The script was tested on ILO4 and ILO5.
+
+### Pre-requisites
+* HPERedfishCmdlets 1.1.0.0 and above module;
+* All Servers must have the same login and password;
+* Prepare CSV file in format like ssdfirm.csv file in example and set $csvpath varible file path as prepared data;
+* Set $csvpathresult varible file path as result data file;
+* Set $user1 as ILO username;
+* Set $pass1 as ILO password;
+
+### Description
+The script is executed on your workstation connected to management (ILO) network.
+It performs the following tasks:
+* Read file from $csvpath with ILO IP addresses(ssdfirm.csv);
+* Trying to connect every ILO with $user1 as user and $pass1 as password;
+* Read the data about SSD drives from ILO;
+* If drives affected advisory - the list of drives and servers send at $csvpathresult CSV file;
+* If customer don't have any affected drives - the script write about it :) 
+
+### PowerShell script
+Execute the script as follow:
+
+    .\ssdfirm-v01.ps1    
+
 ## alert-event-v10
 The PowerShell script `alert-event-v10.ps1` monitor hardware at OneView and move Server profile to another HW by alert event with HPE Blades and Synergy Compute nodes. This is useful base for your monitoring system at critical Hardware services.The script was tested on OneView 4.00.05-0325661 and POSH-HPOneView v4.0.1554.2229.
 
